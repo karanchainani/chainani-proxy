@@ -1,0 +1,9 @@
+{
+  "name": "chainani-notion-proxy",
+  "version": "1.0.0",
+  "description": "Serverless proxy for Chainani Family Legacy Site — Notion + Anthropic integration",
+  "private": true,
+  "engines": {
+    "node": "20.x"
+  }
+}
